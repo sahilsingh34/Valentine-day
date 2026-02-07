@@ -1,5 +1,5 @@
 import { useState, useEffect, useCallback } from 'react';
-import { Heart, Star, Sparkles, Moon, Sun, Cloud, Music, Ghost, Gift, Coffee } from 'lucide-react';
+import { Heart, Star, Sparkles, Moon, Sun, Cloud, Music, Gift } from 'lucide-react';
 import gsap from 'gsap';
 
 interface Card {

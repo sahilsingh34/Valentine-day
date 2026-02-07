@@ -1,5 +1,5 @@
 import { useRef, useEffect, useState, useCallback } from 'react';
-import { Sparkles, Star, Heart } from 'lucide-react';
+import { Star } from 'lucide-react';
 import gsap from 'gsap';
 
 interface Point {
@@ -15,7 +15,6 @@ const LoveConstellation = () => {
     const containerRef = useRef<HTMLDivElement>(null);
     const [points, setPoints] = useState<Point[]>([]);
     const [connections, setConnections] = useState<number[][]>([]);
-    const [isComplete, setIsComplete] = useState(false);
     const [score, setScore] = useState(0);
 
     const generateHeartPoints = useCallback((width: number, height: number) => {
@@ -145,7 +144,6 @@ const LoveConstellation = () => {
     };
 
     const reset = () => {
-        setIsComplete(false);
         setScore(0);
         setConnections([]);
         if (canvasRef.current) {
